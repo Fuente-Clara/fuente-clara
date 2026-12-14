@@ -7,9 +7,16 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://fuente-clara.github.io/fuente-clara/articulos/d01.md</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://fuente-clara.github.io/fuente-clara/articulos/d01.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://fuente-clara.github.io/fuente-clara/articulos/d02.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- articulos publicados: agregar el siguiente <url> aqui -->
 </urlset>
