@@ -1,7 +1,7 @@
 dia,fecha,plataforma,pieza,archivo,estado,utm,notas
 D01,2026-11-30,GitHub Pages,Why this page is so plain,articulos/d01.md,PUBLICADO,github,Texto exacto del lote F1. Verificado 2026-11-30 en https://fuente-clara.github.io/fuente-clara/articulos/d01.md; coincide con el archivo local. Registro de la tarea unica; sin commit.
 D02,2026-12-01,GitHub Pages,An honest ask,articulos/d02.html,PUBLICADO,github,Texto exacto del lote F1 como pagina HTML legible (OK de Pablo 2026-12-14). Conserva literal The money goes to my project.
-D03,2026-12-02,GitHub Pages,What I am building,articulos/d03.md,PENDIENTE_PUBLICACION,github,Texto exacto del lote F1.
+D03,2026-12-02,GitHub Pages,What I am building,articulos/d03.html,PUBLICADO,github,Texto exacto del lote F1 como pagina HTML legible (OK de Pablo 2026-12-14). Publicado 2026-12-15.
 D04,2026-12-03,GitHub Pages,Research & Summary Pack,articulos/d04.md,PENDIENTE_PUBLICACION,github,Enlace real al servicio S1.
 D05,2026-12-04,GitHub Pages,Labels not guesses,articulos/d05.md,PENDIENTE_PUBLICACION,github,Texto exacto del lote F1.
 D06,2026-12-05,GitHub Pages,About the goal,articulos/d06.md,PENDIENTE_PUBLICACION,github,Texto exacto del lote F1.

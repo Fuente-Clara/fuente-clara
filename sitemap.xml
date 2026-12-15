@@ -19,4 +19,10 @@
     <priority>0.8</priority>
   </url>
   <!-- articulos publicados: agregar el siguiente <url> aqui -->
+  <url>
+    <loc>https://fuente-clara.github.io/fuente-clara/articulos/d03.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
